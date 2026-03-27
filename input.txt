@@ -1,0 +1,5 @@
+This is a sample text file
+C++ is powerful and fast
+Competitive programming improves problem solving
+Search engines find relevant information
+This text is used for testing search functionality
