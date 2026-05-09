@@ -1,5 +1,17 @@
-This is a sample text file
-C++ is powerful and fast
-Competitive programming improves problem solving
-Search engines find relevant information
-This text is used for testing search functionality
+This is a sample text file for testing a simple search engine.
+C++ is powerful, fast, and useful for building command-line tools.
+Competitive programming improves problem solving and algorithmic thinking.
+Search engines find relevant information by scanning large collections of text.
+This text is used for testing search functionality in different situations.
+The search feature should find words even when the casing is different.
+For example, Search, search, and SEARCH should all match the same query.
+Phrase search is useful when someone wants to find a group of words together.
+A good text search engine should report the matching line and the total count.
+Punctuation should not break simple searches: text, text. text! and text?
+Sometimes a line may contain the same word many times: code code code.
+Developers often test software with repeated examples and edge cases.
+Input files can include short lines.
+They can also include longer lines with several keywords, repeated keywords, and mixed punctuation.
+Searching for "command-line" should match this command-line example.
+Searching for "problem solving" should match the competitive programming sentence above.
+This final line mentions search one more time to make the sample less tiny.
